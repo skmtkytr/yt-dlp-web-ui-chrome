@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "yt-dlp-web-ui Sender",
+  "description": "Send the current page or a link to a self-hosted yt-dlp-web-ui download queue.",
+  "version": "0.1.0",
+  "permissions": ["storage", "contextMenus", "cookies", "activeTab"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "yt-dlp-web-ui"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}

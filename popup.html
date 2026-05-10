@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h2>yt-dlp-web-ui</h2>
+  <div id="status" class="status"></div>
+  <label>URL
+    <input id="url" type="text" autocomplete="off">
+  </label>
+  <label class="checkbox">
+    <input id="playlist" type="checkbox"> playlist
+  </label>
+  <label class="checkbox">
+    <input id="sendCookies" type="checkbox"> send cookies for this site
+  </label>
+  <label>Extra args
+    <input id="extraArgs" type="text" placeholder="--no-mtime">
+  </label>
+  <div class="row">
+    <button id="enqueue">Add to queue</button>
+    <button id="openOptions" type="button">Settings…</button>
+  </div>
+  <pre id="result"></pre>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
